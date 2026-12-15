@@ -44,7 +44,7 @@
     <aquery.version>0.3.1-SNAPSHOT</aquery.version>
     <cinder.version>0.3.0</cinder.version>
     <leadseal.version>0.2.0</leadseal.version>
-    <protobuf.version>4.36.2</protobuf.version>
+    <protobuf.version>4.37.0</protobuf.version>
     <pyrite.version>0.3.0</pyrite.version>
     <vertx.version>5.2.1</vertx.version>
 
